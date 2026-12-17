@@ -1,0 +1,22 @@
+From: Security Alert <security@yourbank-support.example>
+Reply-To: verify-desk@malicious-drop.example
+Return-Path: <bounce@mailer-unknown.example>
+To: employee@company.example
+Subject: URGENT: Account Suspended - Verify Immediately!
+Date: Thu, 17 Dec 2026 08:15:00 +0000
+Received: from unknown (HELO relay.suspicious-host.example) (203.0.113.88) by mail.company.example; Thu, 17 Dec 2026 08:15:02 +0000
+Authentication-Results: mail.company.example; spf=fail (sender IP 203.0.113.88); dkim=fail; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Dear Customer,
+
+Your corporate banking account has been temporarily suspended due to unusual login activity.
+Failure to verify your credentials within 24 hours will result in permanent account lock.
+
+Click the secure link below to confirm your password immediately:
+http://198.51.100.44/login-verify
+https://bit.ly/3fake-reset-link
+
+Thank you,
+Security Team
